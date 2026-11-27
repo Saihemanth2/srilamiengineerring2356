@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Laxmi Engineering Center | శ్రీ లక్ష్మీ ఇంజినీరింగ్ సెంటర్ – Medak</title>
+    <meta name="description" content="Authorized dealers for CRI Pumps, Birla Nu Pipes, Supreme Pipes, Somany Tiles & Bathware, Plasto Water Tanks, and CRI Wires in Medak since 1988. Fixed-rate transparency. Call 8919200344 or 9392079056.">
+    
+    <!-- Google Fonts: Inter & Noto Sans Telugu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        telugu: ['"Noto Sans Telugu"', 'sans-serif'],
+                    },
+                    colors: {
+                        industrial: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            600: '#1d4ed8',
+                            700: '#1e40af',
+                            800: '#1e3a8a',
+                            900: '#0f2347',
+                            950: '#09152b',
+                        },
+                        amberbrand: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <style>
+        .font-telugu {
+            font-family: 'Noto Sans Telugu', sans-serif;
+        }
+        
+        .blueprint-bg {
+            background-color: #0f2347;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        .product-card {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px -8px rgba(15, 35, 71, 0.14);
+            border-color: #93c5fd;
+        }
+
+        @keyframes softPulse {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
+            70% { box-shadow: 0 0 0 14px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .whatsapp-pulse {
+            animation: softPulse 2.4s infinite;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased pb-20 md:pb-0 selection:bg-amber-400 selection:text-industrial-950">
+
+    <!-- =====================================================================
+         1. TOP UTILITY BAR (Hours, Sunday Closed, Fixed-Rate Policy, Phones)
+    ====================================================================== -->
+    <div class="bg-industrial-950 text-slate-200 text-xs sm:text-sm border-b border-industrial-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col lg:flex-row items-center justify-between gap-2">
+            <!-- Left: Working Hours & Sunday Closed -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-3 gap-y-1">
+                <span class="inline-flex items-center gap-1.5 text-slate-300">
+                    <i class="fa-regular fa-clock text-amber-400"></i>
+                    <span>Mon–Sat: <strong class="text-white font-semibold">10:00 AM – 10:00 PM</strong></span>
+                </span>
+                <span class="inline-flex items-center gap-1 bg-rose-500/20 border border-rose-400/40 text-rose-200 px-2 py-0.5 rounded font-semibold text-[11px]">
+                    <i class="fa-solid fa-calendar-xmark text-rose-300"></i> Sunday Closed
+                </span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="inline-flex items-center gap-1.5 bg-amber-500/15 border border-amber-400/40 text-amber-300 px-2.5 py-0.5 rounded-full font-medium">
+                    <i class="fa-solid fa-tag text-amber-400 text-[11px]"></i>
+                    <span>100% Fixed-Rate Policy</span>
+                </span>
+            </div>
+
+            <!-- Right: Direct Contact Numbers -->
+            <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-slate-300 text-xs">
+                <a href="tel:+918919200344" class="hover:text-amber-400 transition-colors inline-flex items-center gap-1 font-semibold text-white">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span>89192 00344</span>
+                </a>
+                <span class="text-slate-600">/</span>
+                <a href="tel:+919392079056" class="hover:text-amber-400 transition-colors font-semibold text-white">93920 79056</a>
+                <span class="hidden sm:inline text-slate-600">•</span>
+                <a href="tel:+919063290510" class="hidden sm:inline hover:text-amber-400 transition-colors">90632 90510</a>
+                <span class="hidden sm:inline text-slate-600">/</span>
+                <a href="tel:+919382079056" class="hidden sm:inline hover:text-amber-400 transition-colors">93820 79056</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MAIN STICKY HEADER (Bilingual Branding + Est. 1988 + Call/WhatsApp)
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex items-center justify-between gap-3">
+                <!-- Brand Identity -->
+                <a href="#" class="flex items-center gap-3 group min-w-0">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-industrial-800 to-industrial-950 text-amber-400 flex flex-col items-center justify-center shrink-0 shadow-md border border-industrial-700 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-gears text-lg sm:text-xl"></i>
+                        <span class="text-[8px] font-extrabold tracking-widest text-white uppercase mt-0.5">SLEC</span>
+                    </div>
+
+                    <div class="min-w-0">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h1 class="text-base sm:text-xl lg:text-2xl font-extrabold text-industrial-900 tracking-tight truncate">
+                                Sri Laxmi Engineering Center
+                            </h1>
+                            <span class="inline-flex items-center gap-1 bg-amber-100 text-amber-900 border border-amber-300 text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded-md uppercase tracking-wide shrink-0">
+                                <i class="fa-solid fa-award text-amber-600"></i> Est. 1988
+                            </span>
+                        </div>
+                        <p class="font-telugu text-xs sm:text-sm font-bold text-industrial-700 truncate mt-0.5">
+                            శ్రీ లక్ష్మీ ఇంజినీరింగ్ సెంటర్ – మెదక్
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden xl:flex items-center gap-6 text-sm font-semibold text-slate-600">
+                    <a href="#catalog" class="hover:text-industrial-700 transition-colors">Products</a>
+                    <a href="#brands" class="hover:text-industrial-700 transition-colors">Authorized Brands</a>
+                    <a href="#locations" class="hover:text-industrial-700 transition-colors">Medak Branches</a>
+                </nav>
+
+                <!-- Quick Call & WhatsApp Action Buttons -->
+                <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                    <a href="tel:+918919200344" 
+                       class="inline-flex items-center gap-2 bg-industrial-800 hover:bg-industrial-900 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2.5 rounded-xl shadow-sm transition-all active:scale-95">
+                        <i class="fa-solid fa-phone text-amber-400"></i>
+                        <span class="hidden sm:inline">Call Store</span>
+                    </a>
+                    <a href="https://wa.me/918919200344?text=Hello%20Sri%20Laxmi%20Engineering%20Center%20Medak%2C%20I%20would%20like%20to%20enquire%20about%20products%20and%20pricing." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2.5 rounded-xl shadow-sm transition-all active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                        <span class="hidden sm:inline">WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. HERO SECTION
+    ====================================================================== -->
+    <section class="blueprint-bg text-white relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-blue-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                
+                <!-- Left Column: Main Value Proposition -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium text-amber-300">
+                        <i class="fa-solid fa-shield-halved text-amber-400"></i>
+                        <span>38 Years of Engineering Trust in Medak Since 1988</span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                        Medak’s Trusted Hub for 
+                        <span class="text-amber-400">Pumps, Pipes, Tiles &amp; Sanitaryware</span>
+                    </h2>
+
+                    <p class="font-telugu text-base sm:text-lg text-blue-100/90 font-medium">
+                        నాణ్యమైన పంపులు, పైపులు, టైల్స్ మరియు హార్డ్‌వేర్ – ఒకే ధర, నమ్మకమైన సేవ (1988 నుండి).
+                    </p>
+
+                    <p class="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        Supplying 100% genuine, factory-warranted building, agricultural, and plumbing materials across Medak District. Experience zero-haggle transparency with our signature <strong class="text-white">Fixed-Rate Policy</strong> across both our MG Road and Autonagar showrooms.
+                    </p>
+
+                    <!-- Primary CTAs -->
+                    <div class="pt-2 flex flex-wrap items-center gap-3 sm:gap-4">
+                        <a href="#catalog" 
+                           class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-industrial-950 font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-lg shadow-amber-500/20 transition-all active:scale-95">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <span>Browse Product Catalog</span>
+                        </a>
+                        <a href="#locations" 
+                           class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-all">
+                            <i class="fa-solid fa-store text-amber-400"></i>
+                            <span>Visit Medak Stores</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Store Timing & Trust Highlights Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 sm:p-6 shadow-2xl space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Store Timings &amp; Direct Lines</span>
+                            <span id="liveStatusBadge" class="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-2.5 py-0.5 rounded-full font-semibold">
+                                ● Mon–Sat: 10 AM – 10 PM
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 gap-3.5">
+                            <!-- Working Hours Highlight -->
+                            <div class="flex items-start gap-3.5 bg-industrial-950/60 p-3.5 rounded-xl border border-amber-400/30">
+                                <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-clock text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-sm sm:text-base">Working Hours: 10:00 AM – 10:00 PM</h3>
+                                    <p class="text-xs text-slate-300 mt-0.5">
+                                        Open <strong class="text-white">Monday to Saturday</strong> (Closes at 10:00 PM). 
+                                        <span class="text-rose-300 font-semibold">Closed on Sundays.</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Direct Phone Lines -->
+                            <div class="flex items-start gap-3.5 bg-industrial-950/50 p-3.5 rounded-xl border border-white/10">
+                                <div class="w-10 h-10 rounded-lg bg-blue-500/20 text-blue-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-sm sm:text-base">Store Contact Numbers</h3>
+                                    <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+                                        Engineering Center: <a href="tel:+918919200344" class="text-amber-300 font-semibold hover:underline">89192 00344</a>, <a href="tel:+919392079056" class="text-amber-300 font-semibold hover:underline">93920 79056</a><br>
+                                        Additional Lines: <a href="tel:+919063290510" class="text-white font-medium hover:underline">90632 90510</a>, <a href="tel:+919382079056" class="text-white font-medium hover:underline">93820 79056</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Fixed-Rate Policy -->
+                            <div class="flex items-start gap-3.5 bg-industrial-950/50 p-3.5 rounded-xl border border-white/10">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-scale-balanced text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-white text-sm sm:text-base">100% Authorized &amp; Fixed-Rate Policy</h3>
+                                    <p class="text-xs text-slate-300 mt-0.5">CRI Pumps &amp; Wires, Birla Nu, Supreme, Somany &amp; Plasto with honest standardized pricing.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. AUTHORIZED BRANDS SHOWCASE STRIP
+    ====================================================================== -->
+    <section id="brands" class="bg-white border-b border-slate-200 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="text-center md:text-left shrink-0">
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-industrial-600 block">Official Channel Partner</span>
+                    <h2 class="text-sm sm:text-base font-extrabold text-slate-900">Authorized Brands Stocked</h2>
+                </div>
+
+                <!-- Brand Filter Pills -->
+                <div class="flex flex-wrap items-center justify-center md:justify-end gap-2.5 sm:gap-3">
+                    <button type="button" onclick="quickFilterBrand('CRI')" class="brand-pill px-4 py-2 rounded-xl bg-slate-100 hover:bg-industrial-50 border border-slate-200 hover:border-industrial-300 transition-all flex items-center gap-2 group">
+                        <span class="w-2.5 h-2.5 rounded-full bg-red-600"></span>
+                        <span class="font-extrabold text-slate-800 group-hover:text-industrial-800 text-xs sm:text-sm tracking-tight">C.R.I. PUMPS &amp; WIRES</span>
+                    </button>
+
+                    <button type="button" onclick="quickFilterBrand('Birla Nu')" class="brand-pill px-4 py-2 rounded-xl bg-slate-100 hover:bg-industrial-50 border border-slate-200 hover:border-industrial-300 transition-all flex items-center gap-2 group">
+                        <span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>
+                        <span class="font-extrabold text-slate-800 group-hover:text-industrial-800 text-xs sm:text-sm tracking-tight">BIRLA NU PIPES</span>
+                    </button>
+
+                    <button type="button" onclick="quickFilterBrand('Supreme')" class="brand-pill px-4 py-2 rounded-xl bg-slate-100 hover:bg-industrial-50 border border-slate-200 hover:border-industrial-300 transition-all flex items-center gap-2 group">
+                        <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                        <span class="font-extrabold text-slate-800 group-hover:text-industrial-800 text-xs sm:text-sm tracking-tight">SUPREME PIPES</span>
+                    </button>
+
+                    <button type="button" onclick="quickFilterBrand('Somany')" class="brand-pill px-4 py-2 rounded-xl bg-slate-100 hover:bg-industrial-50 border border-slate-200 hover:border-industrial-300 transition-all flex items-center gap-2 group">
+                        <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+                        <span class="font-extrabold text-slate-800 group-hover:text-industrial-800 text-xs sm:text-sm tracking-tight">SOMANY TILES &amp; BATHWARE</span>
+                    </button>
+
+                    <button type="button" onclick="quickFilterBrand('Plasto')" class="brand-pill px-4 py-2 rounded-xl bg-slate-100 hover:bg-industrial-50 border border-slate-200 hover:border-industrial-300 transition-all flex items-center gap-2 group">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+                        <span class="font-extrabold text-slate-800 group-hover:text-industrial-800 text-xs sm:text-sm tracking-tight">PLASTO TANKS</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. INTERACTIVE PRODUCT CATALOG
+    ====================================================================== -->
+    <section id="catalog" class="py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-industrial-600">Fixed-Rate Product Range</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-industrial-950 mt-1">
+                        Explore Our Engineering &amp; Building Catalog
+                    </h2>
+                    <p class="text-slate-600 text-sm mt-1">
+                        Filter by category or search by brand, HP rating, or pipe size. Request instant WhatsApp quotes.
+                    </p>
+                </div>
+
+                <!-- Search Box -->
+                <div class="relative w-full lg:w-80">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                    <input 
+                        type="search" 
+                        id="searchInput" 
+                        placeholder="Search CRI, Birla Nu, Supreme, Somany..." 
+                        class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-industrial-600 focus:border-industrial-600 shadow-sm"
+                    >
+                </div>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-6">
+                <button type="button" data-category="all" class="cat-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-industrial-900 text-white shadow-sm shrink-0 transition-all">
+                    All Products
+                </button>
+                <button type="button" data-category="pumps" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 shrink-0 transition-all">
+                    CRI Pumps &amp; Motors
+                </button>
+                <button type="button" data-category="pipes" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 shrink-0 transition-all">
+                    Birla Nu &amp; Supreme Pipes
+                </button>
+                <button type="button" data-category="tiles" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 shrink-0 transition-all">
+                    Somany Tiles &amp; Bathware
+                </button>
+                <button type="button" data-category="tanks" class="cat-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 shrink-0 transition-all">
+                    Plasto Tanks &amp; CRI Wires
+                </button>
+            </div>
+
+            <!-- Active Filter Notice -->
+            <div id="filterBanner" class="hidden mb-6 flex items-center justify-between bg-industrial-50 border border-industrial-200 text-industrial-900 px-4 py-2.5 rounded-xl text-sm">
+                <span id="filterBannerText" class="font-medium"></span>
+                <button type="button" onclick="resetFilters()" class="text-xs font-bold text-industrial-700 hover:underline">
+                    Clear Filter
+                </button>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. MEDAK STORE LOCATIONS & INSTANT QUOTE FORM
+    ====================================================================== -->
+    <section id="locations" class="bg-white border-t border-slate-200 py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-industrial-600">Visit Us in Medak</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-industrial-950 mt-1">
+                    Our Showrooms &amp; Direct Enquiry
+                </h2>
+                <p class="text-slate-600 text-sm mt-2">
+                    Open Monday to Saturday, 10:00 AM – 10:00 PM (Sunday Closed). Fixed-rate billing across all branches.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Branch 1: MG Road Main Showroom -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="bg-industrial-900 text-amber-400 text-[11px] font-bold px-2.5 py-1 rounded-md uppercase">Flagship Store • Est. 1988</span>
+                            <i class="fa-solid fa-location-dot text-industrial-700 text-lg"></i>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-slate-900">MG Road Main Showroom</h3>
+                        <p class="font-telugu text-xs font-bold text-industrial-700 mt-0.5">ఎం.జి. రోడ్, శివాజీ విగ్రహం వద్ద – మెదక్</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            MG Road, Near Shivaji Statue,<br>
+                            Medak – 502110, Telangana
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-slate-200 space-y-1.5 text-sm">
+                            <p class="font-semibold text-slate-800">
+                                <i class="fa-solid fa-phone text-industrial-700 mr-1.5"></i>
+                                <a href="tel:+918919200344" class="hover:underline">89192 00344</a> /
+                                <a href="tel:+919392079056" class="hover:underline">93920 79056</a>
+                            </p>
+                            <p class="text-xs text-slate-500">Specializing in CRI Pumps, Wires, Pipes &amp; Hardware</p>
+                        </div>
+                    </div>
+                    <div class="mt-5 flex gap-2">
+                        <a href="https://maps.google.com/?q=Sri+Laxmi+Engineering+Center+MG+Road+Medak+502110" target="_blank" rel="noopener noreferrer"
+                           class="w-full text-center bg-industrial-800 hover:bg-industrial-900 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition-colors">
+                            <i class="fa-solid fa-diamond-turn-right mr-1"></i> Open Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Branch 2: Autonagar Showroom -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-md uppercase">Tiles &amp; Pipes Hub</span>
+                            <i class="fa-solid fa-warehouse text-amber-600 text-lg"></i>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-slate-900">Autonagar Showroom</h3>
+                        <p class="font-telugu text-xs font-bold text-industrial-700 mt-0.5">ఆటోనగర్, రాందాస్ చౌరస్తా వద్ద – మెదక్</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            Autonagar, Near Ramdas Chowrastha,<br>
+                            Medak – 502110, Telangana
+                        </p>
+                        <div class="mt-4 pt-4 border-t border-slate-200 space-y-1.5 text-sm">
+                            <p class="font-semibold text-slate-800">
+                                <i class="fa-solid fa-phone text-industrial-700 mr-1.5"></i>
+                                <a href="tel:+919063290510" class="hover:underline">90632 90510</a> /
+                                <a href="tel:+919382079056" class="hover:underline">93820 79056</a>
+                            </p>
+                            <p class="text-xs text-slate-500">Somany Tiles, Bathware, Bulk Pipes &amp; Plasto Tanks</p>
+                        </div>
+                    </div>
+                    <div class="mt-5 flex gap-2">
+                        <a href="https://maps.google.com/?q=Sri+Laxmi+Engineering+Center+Autonagar+Medak+502110" target="_blank" rel="noopener noreferrer"
+                           class="w-full text-center bg-industrial-800 hover:bg-industrial-900 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition-colors">
+                            <i class="fa-solid fa-diamond-turn-right mr-1"></i> Open Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick WhatsApp Estimate Form -->
+                <div class="bg-industrial-950 text-white rounded-2xl p-6 shadow-xl">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Instant Fixed-Rate Quote</span>
+                    <h3 class="text-lg font-extrabold mt-1">Send Requirement on WhatsApp</h3>
+                    <p class="text-xs text-slate-300 mt-1 mb-4">Get exact stock availability and fixed pricing directly from our Medak counter.</p>
+
+                    <form id="quoteForm" class="space-y-3">
+                        <div>
+                            <label for="custName" class="sr-only">Your Name</label>
+                            <input type="text" id="custName" required placeholder="Your Name"
+                                   class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amber-400">
+                        </div>
+                        <div>
+                            <label for="custBrand" class="sr-only">Brand or Category</label>
+                            <select id="custBrand" class="w-full px-3.5 py-2.5 rounded-xl bg-industrial-900 border border-white/15 text-white text-sm focus:outline-none focus:border-amber-400">
+                                <option value="CRI Pumps & Motors">CRI Pumps &amp; Motors</option>
+                                <option value="Birla Nu Pipes & Fittings">Birla Nu Pipes &amp; Fittings</option>
+                                <option value="Supreme Pipes & Fittings">Supreme Pipes &amp; Fittings</option>
+                                <option value="Somany Tiles & Bathware">Somany Tiles &amp; Bathware</option>
+                                <option value="Plasto Water Tanks">Plasto Water Tanks</option>
+                                <option value="CRI Wires & Cables">CRI Wires &amp; Cables</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="custNotes" class="sr-only">Item Details</label>
+                            <textarea id="custNotes" rows="2" placeholder="HP rating, pipe diameter, tile size, or quantity..."
+                                      class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-amber-400"></textarea>
+                        </div>
+                        <button type="submit"
+                                class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm py-3 px-4 rounded-xl shadow-lg transition-all active:scale-95">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Send Enquiry via WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. FOOTER & MOBILE STICKY ACTION BAR
+    ====================================================================== -->
+    <footer class="bg-industrial-950 text-slate-300 border-t border-industrial-800 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+            <div>
+                <p class="font-extrabold text-white text-base">Sri Laxmi Engineering Center <span class="text-amber-400 text-xs font-bold ml-1">EST. 1988</span></p>
+                <p class="font-telugu text-xs text-slate-400 mt-0.5">శ్రీ లక్ష్మీ ఇంజినీరింగ్ సెంటర్ – మెదక్ (MG Road &amp; Autonagar)</p>
+                <p class="text-xs text-slate-400 mt-1">Mon–Sat: 10:00 AM – 10:00 PM • Sunday Closed • 100% Fixed-Rate Policy</p>
+            </div>
+            <div class="text-xs text-slate-400 space-y-1">
+                <p>Phones: <a href="tel:+918919200344" class="text-white hover:text-amber-400">89192 00344</a> | <a href="tel:+919392079056" class="text-white hover:text-amber-400">93920 79056</a> | <a href="tel:+919063290510" class="text-white hover:text-amber-400">90632 90510</a></p>
+                <p>&copy; <span id="currentYear"></span> Sri Laxmi Engineering Center, Medak. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Desktop) -->
+    <a href="https://wa.me/918919200344?text=Hello%20Sri%20Laxmi%20Engineering%20Center%20Medak%2C%20I%20need%20help%20with%20an%20enquiry."
+       target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+       class="hidden md:flex fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white items-center justify-center shadow-2xl whatsapp-pulse transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Mobile Bottom Sticky Call / WhatsApp Bar -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white border-t border-slate-200 px-3 py-2 grid grid-cols-2 gap-2 shadow-lg">
+        <a href="tel:+918919200344" class="flex items-center justify-center gap-2 bg-industrial-900 text-white font-bold text-xs py-2.5 rounded-xl">
+            <i class="fa-solid fa-phone text-amber-400"></i> Call 89192 00344
+        </a>
+        <a href="https://wa.me/918919200344?text=Hello%20Sri%20Laxmi%20Engineering%20Center%20Medak%2C%20I%20would%20like%20to%20enquire%20about%20products."
+           target="_blank" rel="noopener noreferrer"
+           class="flex items-center justify-center gap-2 bg-emerald-600 text-white font-bold text-xs py-2.5 rounded-xl">
+            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Quote
+        </a>
+    </div>
+
+    <!-- =====================================================================
+         7. JAVASCRIPT LOGIC
+    ====================================================================== -->
+    <script>
+        const products = [
+            {
+                id: 1,
+                brand: "CRI",
+                category: "pumps",
+                title: "CRI Borewell Submersible Pumps",
+                telugu: "బోర్‌వెల్ సబ్‌మెర్సిబుల్ పంపులు",
+                specs: "3\", 4\" & 6\" | 0.5 HP to 20 HP | Oil & Water Filled",
+                desc: "High-efficiency stainless steel and cast-iron borewell pumpsets built for Medak agricultural and deep-well water tables.",
+                icon: "fa-water"
+            },
+            {
+                id: 2,
+                brand: "CRI",
+                category: "pumps",
+                title: "CRI Domestic & Monoblock Pumps",
+                telugu: "డొమెస్టిక్ & మోనోబ్లాక్ పంపులు",
+                specs: "0.5 HP to 2 HP | Self-Priming & Centrifugal",
+                desc: "Reliable residential pressure and overhead tank filling pumps with thermal overload protection.",
+                icon: "fa-faucet-drip"
+            },
+            {
+                id: 3,
+                brand: "CRI",
+                category: "pumps",
+                title: "CRI Openwell & Solar Pump Sets",
+                telugu: "ఓపెన్‌వెల్ & సోలార్ పంపులు",
+                specs: "Horizontal & Vertical | Agricultural & Irrigation",
+                desc: "Heavy-duty openwell submersible pumps and MNRE-compliant solar pumping systems.",
+                icon: "fa-solar-panel"
+            },
+            {
+                id: 4,
+                brand: "Birla Nu",
+                category: "pipes",
+                title: "Birla Nu CPVC & UPVC Plumbing Pipes",
+                telugu: "బిర్లా ను CPVC & UPVC పైపులు",
+                specs: "SDR 11 / SDR 13.5 | SCH 40 & SCH 80",
+                desc: "Lead-free hot and cold water plumbing pipes and brass-threaded fittings for residential & commercial buildings.",
+                icon: "fa-grip-lines"
+            },
+            {
+                id: 5,
+                brand: "Supreme",
+                category: "pipes",
+                title: "Supreme Agricultural PVC & Column Pipes",
+                telugu: "సుప్రీమ్ అగ్రి & కాలమ్ పైపులు",
+                specs: "20mm to 315mm | High-Pressure Submersible Riser Pipes",
+                desc: "Square-threaded heavy-duty column pipes and rigid PVC irrigation pipes engineered for high pump head loads.",
+                icon: "fa-arrows-up-down"
+            },
+            {
+                id: 6,
+                brand: "Supreme",
+                category: "pipes",
+                title: "Supreme SWR & Underground Drainage Pipes",
+                telugu: "సుప్రీమ్ SWR డ్రైనేజీ పైపులు",
+                specs: "75mm, 90mm, 110mm, 160mm | Ringfit & Selfit",
+                desc: "Leak-proof soil, waste, and rainwater drainage systems with complete bends, traps, and cowls.",
+                icon: "fa-diagram-project"
+            },
+            {
+                id: 7,
+                brand: "Somany",
+                category: "tiles",
+                title: "Somany Vitrified Floor & Wall Tiles",
+                telugu: "సోమానీ ఫ్లోర్ & వాల్ టైల్స్",
+                specs: "GVT, PGVT, Double Charge & Elevation Tiles",
+                desc: "Scratch-resistant living room, kitchen, parking, and exterior elevation tiles in modern finishes.",
+                icon: "fa-border-all"
+            },
+            {
+                id: 8,
+                brand: "Somany",
+                category: "tiles",
+                title: "Somany Sanitaryware & Bath Fittings",
+                telugu: "సోమానీ శానిటరీవేర్ & బాత్ ఫిట్టింగ్స్",
+                specs: "EWC Closets, Wash Basins, Diverters & Showers",
+                desc: "Complete bathroom suites, chrome-plated faucets, angle cocks, and concealed cisterns.",
+                icon: "fa-bath"
+            },
+            {
+                id: 9,
+                brand: "Plasto",
+                category: "tanks",
+                title: "Plasto Multi-Layer Water Storage Tanks",
+                telugu: "ప్లాస్టో వాటర్ ట్యాంకులు",
+                specs: "500L to 5000L | 3-Layer, 4-Layer & Foam Insulated",
+                desc: "UV-stabilized, food-grade overhead and loft water tanks built to keep water cool in Telangana summers.",
+                icon: "fa-database"
+            },
+            {
+                id: 10,
+                brand: "CRI",
+                category: "tanks",
+                title: "CRI Submersible Cables, Starters & Preventers",
+                telugu: "CRI కేబుల్స్, స్టార్టర్లు & ప్రివెంటర్లు",
+                specs: "3-Core Flat Cables | Single-Phase & Timer Preventers",
+                desc: "Pure copper submersible flat cables, digital control panels, dry-run preventers, and house wiring.",
+                icon: "fa-bolt"
+            }
+        ];
+
+        let activeCategory = "all";
+        let activeBrand = "";
+
+        const productGrid = document.getElementById("productGrid");
+        const searchInput = document.getElementById("searchInput");
+        const filterBanner = document.getElementById("filterBanner");
+        const filterBannerText = document.getElementById("filterBannerText");
+
+        function renderProducts() {
+            const query = searchInput.value.trim().toLowerCase();
+
+            const filtered = products.filter(item => {
+                const matchCat = activeCategory === "all" || item.category === activeCategory;
+                const matchBrand = !activeBrand || item.brand.toLowerCase() === activeBrand.toLowerCase();
+                const matchQuery = !query ||
+                    item.title.toLowerCase().includes(query) ||
+                    item.brand.toLowerCase().includes(query) ||
+                    item.specs.toLowerCase().includes(query) ||
+                    item.desc.toLowerCase().includes(query);
+                return matchCat && matchBrand && matchQuery;
+            });
+
+            if (activeBrand) {
+                filterBanner.classList.remove("hidden");
+                filterBannerText.innerHTML = `Showing authorized <strong>${activeBrand}</strong> products (100% Fixed-Rate Policy).`;
+            } else {
+                filterBanner.classList.add("hidden");
+            }
+
+            if (filtered.length === 0) {
+                productGrid.innerHTML = `
+                    <div class="col-span-full bg-white border border-slate-200 rounded-2xl p-8 text-center">
+                        <p class="font-bold text-slate-800 text-base">No matching items found in quick view.</p>
+                        <p class="text-sm text-slate-500 mt-1">We stock full dealer catalogs. Call <a href="tel:+918919200344" class="text-industrial-700 font-bold underline">89192 00344</a> or <a href="tel:+919392079056" class="text-industrial-700 font-bold underline">93920 79056</a> for immediate assistance.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            productGrid.innerHTML = filtered.map(item => {
+                const waText = encodeURIComponent(`Hello Sri Laxmi Engineering Center Medak, please share fixed-rate pricing and availability for: ${item.title} (${item.brand}).`);
+                return `
+                    <article class="product-card bg-white border border-slate-200 rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="inline-flex items-center gap-1.5 bg-industrial-50 text-industrial-800 border border-industrial-200 text-xs font-extrabold px-2.5 py-1 rounded-lg">
+                                    ${item.brand}
+                                </span>
+                                <span class="w-9 h-9 rounded-xl bg-slate-100 text-industrial-800 flex items-center justify-center">
+                                    <i class="fa-solid ${item.icon}"></i>
+                                </span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-slate-900 leading-snug">${item.title}</h3>
+                            <p class="font-telugu text-xs font-bold text-industrial-700 mt-0.5">${item.telugu}</p>
+                            <p class="text-xs font-semibold text-amber-700 bg-amber-50 border border-amber-200/80 rounded-lg px-2.5 py-1 mt-3">
+                                ${item.specs}
+                            </p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">${item.desc}</p>
+                        </div>
+
+                        <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                            <span class="text-[11px] font-bold text-emerald-700">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Fixed-Rate Item
+                            </span>
+                            <a href="https://wa.me/918919200344?text=${waText}" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors">
+                                <i class="fa-brands fa-whatsapp text-sm"></i> Enquire Price
+                            </a>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        // Category Tabs Click
+        document.querySelectorAll(".cat-tab").forEach(tab => {
+            tab.addEventListener("click", () => {
+                document.querySelectorAll(".cat-tab").forEach(t => {
+                    t.classList.remove("bg-industrial-900", "text-white");
+                    t.classList.add("bg-white", "text-slate-700", "border", "border-slate-200");
+                });
+                tab.classList.remove("bg-white", "text-slate-700", "border", "border-slate-200");
+                tab.classList.add("bg-industrial-900", "text-white");
+
+                activeCategory = tab.dataset.category;
+                activeBrand = "";
+                renderProducts();
+            });
+        });
+
+        // Brand Pill Quick Filter
+        function quickFilterBrand(brandName) {
+            activeBrand = brandName;
+            activeCategory = "all";
+            document.querySelectorAll(".cat-tab").forEach(t => {
+                t.classList.remove("bg-industrial-900", "text-white");
+                t.classList.add("bg-white", "text-slate-700", "border", "border-slate-200");
+            });
+            const allTab = document.querySelector('.cat-tab[data-category="all"]');
+            if (allTab) {
+                allTab.classList.remove("bg-white", "text-slate-700", "border", "border-slate-200");
+                allTab.classList.add("bg-industrial-900", "text-white");
+            }
+            renderProducts();
+            document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function resetFilters() {
+            activeBrand = "";
+            activeCategory = "all";
+            searchInput.value = "";
+            renderProducts();
+        }
+
+        searchInput.addEventListener("input", renderProducts);
+
+        // WhatsApp Quote Form
+        document.getElementById("quoteForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = document.getElementById("custName").value.trim();
+            const brand = document.getElementById("custBrand").value;
+            const notes = document.getElementById("custNotes").value.trim();
+
+            const msg =
+                `Hello Sri Laxmi Engineering Center (Medak),%0A` +
+                `Name: ${encodeURIComponent(name)}%0A` +
+                `Category: ${encodeURIComponent(brand)}%0A` +
+                (notes ? `Requirement: ${encodeURIComponent(notes)}` : "");
+
+            window.open(`https://wa.me/918919200344?text=${msg}`, "_blank", "noopener,noreferrer");
+        });
+
+        // Live Store Open/Closed Status (IST: Mon-Sat 10 AM - 10 PM, Sun Closed)
+        function updateLiveStatus() {
+            const badge = document.getElementById("liveStatusBadge");
+            if (!badge) return;
+            const now = new Date();
+            const day = now.getDay(); // 0 = Sunday
+            const hour = now.getHours();
+
+            if (day === 0) {
+                badge.textContent = "● Closed Today (Sunday)";
+                badge.className = "text-xs bg-rose-500/20 text-rose-200 border border-rose-400/30 px-2.5 py-0.5 rounded-full font-semibold";
+            } else if (hour >= 10 && hour < 22) {
+                badge.textContent = "● Open Now • Closes 10:00 PM";
+                badge.className = "text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-2.5 py-0.5 rounded-full font-semibold";
+            } else {
+                badge.textContent = "● Closed Now • Opens 10:00 AM";
+                badge.className = "text-xs bg-amber-500/20 text-amber-200 border border-amber-400/30 px-2.5 py-0.5 rounded-full font-semibold";
+            }
+        }
+
+        document.getElementById("currentYear").textContent = new Date().getFullYear();
+        updateLiveStatus();
+        renderProducts();
+    </script>
+</body>
+</html>
